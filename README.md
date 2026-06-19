@@ -103,4 +103,4 @@ After each expense, the app recalculates debts for the whole group. Instead of s
 mvn test
 ```
 
-The `DebtSimplifierTest` covers the core algorithm — cycles, empty inputs, settled debts, direct payments.
+The `DebtSimplifierTest` covers the core algorithm — cycles, empty inputs, settled debts, direct payment.
