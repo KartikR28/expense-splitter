@@ -97,10 +97,3 @@ POST /api/groups/1/expenses
 
 After each expense, the app recalculates debts for the whole group. Instead of storing A→B and B→C separately, it computes each person's net balance and uses a greedy algorithm to find the minimum number of payments that clears everyone. So if Alice owes Bob ₹300 and Bob owes Charlie ₹300, the simplifier collapses that into: Alice pays Charlie ₹300 directly.
 
-## Running tests
-
-```bash
-mvn test
-```
-
-The `DebtSimplifierTest` covers the core algorithm — cycles, empty inputs, settled debts, direct payment.
